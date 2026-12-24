@@ -6,6 +6,8 @@ The full file: 31,682 football matches from 9 leagues of the Americas, from the 
 
 ⚽ **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/americas-football-opening-closing-odds/?utm_source=github&utm_medium=repo&utm_campaign=americas_open_close&utm_content=whop_readme_top)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/diswpw?utm_source=github&utm_medium=repo&utm_campaign=americas_open_close&utm_content=readme_top) — monthly updates available
 
+🎯 **Only need one league?** The [Brasileirão](https://whop.com/oliviersportsdata/brasileirao-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=americas_open_close&utm_content=one_brasileirao_top) is also sold on its own: see [the table below](#one-competition-at-a-time).
+
 ---
 
 ## What's in this sample
@@ -42,6 +44,18 @@ df = pd.read_csv("opening_closing_sample/Americas_Opening_Closing_Odds_Sample.cs
 - USA: MLS (4,714)
 - Venezuela: Liga FUTVE (2,825)
 
+## One competition at a time
+
+The Brasileirão is also sold on its own: one file for the match odds, another for the corners and cards. Monthly updates are available for each file.
+
+| Competition | Opening & closing odds | Corners & cards odds |
+|---|---|---|
+| Brasileirão | [Whop](https://whop.com/oliviersportsdata/brasileirao-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=americas_open_close&utm_content=one_brasileirao_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/qzgoki?utm_source=github&utm_medium=repo&utm_campaign=americas_open_close&utm_content=one_brasileirao_gumroad) | [Whop](https://whop.com/oliviersportsdata/brasileirao-corners-cards-odds-pinnacle-2021-2026/?utm_source=github&utm_medium=repo&utm_campaign=americas_open_close&utm_content=corners_brasileirao_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/qtjvmt?utm_source=github&utm_medium=repo&utm_campaign=americas_open_close&utm_content=corners_brasileirao_gumroad) |
+
+- **Opening & closing odds**: from the 2020 season, Pinnacle, Bet365, 1xBet and Unibet at the opening and at the closing, Betfair Exchange at the closing. 1X2, Over/Under goals and Asian handicap, each price with its time (UTC).
+- **Corners & cards odds**: from the 2021 season, Pinnacle's opening and closing odds with their times, next to the count the bets were settled on. Cards start in July 2023. Free sample: [25 matches, 21 competitions](https://github.com/ovignez-hash/football-corners-cards-odds-pinnacle).
+- This pack goes further back, to August 2016, and its five books are not exactly the same: Betsson and Betfair Sportsbook instead of 1xBet and Betfair Exchange.
+
 ## Coverage, book by book (full file)
 
 Matches with a closing price, and median time of the first and last 1X2 price before kickoff.
@@ -70,7 +84,7 @@ Stated up front rather than discovered after paying.
 - Bet365's Over/Under since October 26, 2025: the source often shifted the line by 0.25 goal. 71 openings and closings were corrected against Pinnacle and Betsson; 112 others could not be checked and are kept as published.
 - Odds settle on the 90 minutes: extra time is in separate columns.
 - The data starts on August 28, 2016, so the seasons under way on that date are incomplete. It runs through November 30, 2026.
-- No corners, cards, player props or match statistics here: corners and cards are in separate files.
+- No corners, cards, player props or match statistics here: corners and cards are in [separate files, one per competition](#one-competition-at-a-time).
 
 ## One real match
 
